@@ -1,7 +1,6 @@
 # Hi, I'm Ozan 👋
 
- Full-stack software engineer building scalable products with **Python (FastAPI)**, **Node.js**, **Next.js**, and **React**.  
- Focused on **AI/LLM integrations**, **search (Elasticsearch, vector search)**, and performance-driven architectures.  
+Full-stack software engineer. I build production features, platform integrations and LLM-powered products. Python · Node.js · Next.js · React
 
 ---
 
