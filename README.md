@@ -1,6 +1,6 @@
 # Hi, I'm Ozan 👋
 
-Full-stack software engineer. I build production features, platform integrations and LLM-powered products. Python · Node.js · Next.js · React
+Full-stack software engineer. I build production features, platform integrations and LLM-powered products
 
 ---
 
